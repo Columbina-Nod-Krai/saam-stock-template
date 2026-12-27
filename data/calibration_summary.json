@@ -1,0 +1,238 @@
+{
+  "as_of_kst": "2026-12-27T21:55:00+09:00",
+  "source": "사암증권(372.ro) 비로그인·한국어/KRW 모드",
+  "total_rows": 185,
+  "deep_dive_count": 71,
+  "queue_874": {
+    "total_unique": 857,
+    "done": 66,
+    "waiting": 791,
+    "excluded_category": "지구 온라인"
+  },
+  "metrics_percentiles": {
+    "market_cap_krw": {
+      "n": 71,
+      "p10": 77520000.0,
+      "p25": 432852400.0,
+      "p50": 947588500.0,
+      "p75": 2387010335.0,
+      "p90": 4802376000.0
+    },
+    "pbr": {
+      "n": 71,
+      "p10": 1.5,
+      "p25": 1.8,
+      "p50": 2.4,
+      "p75": 4.2,
+      "p90": 20.5
+    },
+    "bps_krw": {
+      "n": 71,
+      "p10": 7419.0,
+      "p25": 21157.5,
+      "p50": 47332.0,
+      "p75": 67513.5,
+      "p90": 94837.0
+    },
+    "refund_rate_1m_pct": {
+      "n": 71,
+      "p10": 0.67,
+      "p25": 2.33,
+      "p50": 4.16,
+      "p75": 8.41,
+      "p90": 10.56
+    },
+    "lockup_pct": {
+      "n": 71,
+      "p10": 5.63,
+      "p25": 35.62,
+      "p50": 46.17,
+      "p75": 52.98,
+      "p90": 66.49
+    },
+    "chg_1w_pct": {
+      "n": 71,
+      "p10": 1.95,
+      "p25": 4.57,
+      "p50": 9.25,
+      "p75": 24.46,
+      "p90": 37.85
+    },
+    "chg_1m_pct": {
+      "n": 68,
+      "p10": 10.12,
+      "p25": 24.81,
+      "p50": 52.23,
+      "p75": 89.42,
+      "p90": 142.75
+    },
+    "discretionary_fund_count": {
+      "n": 71,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p50": 2.0,
+      "p75": 2.0,
+      "p90": 3.0
+    }
+  },
+  "category_summary_min_n2": {
+    "블루 아카이브": {
+      "n": 22,
+      "median_market_cap_krw": 1943327000.0,
+      "median_pbr": 3.3,
+      "median_refund_rate_1m_pct": 3.9,
+      "median_lockup_pct": 45.3
+    },
+    "우마무스메": {
+      "n": 8,
+      "median_market_cap_krw": 1227325750.0,
+      "median_pbr": 2.75,
+      "median_refund_rate_1m_pct": 2.96,
+      "median_lockup_pct": 50.34
+    },
+    "스텔라 소라": {
+      "n": 6,
+      "median_market_cap_krw": 123365550.0,
+      "median_pbr": 1.9,
+      "median_refund_rate_1m_pct": 7.4,
+      "median_lockup_pct": 52.66
+    },
+    "원신": {
+      "n": 5,
+      "median_market_cap_krw": 741305000.0,
+      "median_pbr": 2.0,
+      "median_refund_rate_1m_pct": 2.81,
+      "median_lockup_pct": 50.67
+    },
+    "붕괴: 스타레일": {
+      "n": 4,
+      "median_market_cap_krw": 674533500.0,
+      "median_pbr": 1.95,
+      "median_refund_rate_1m_pct": 2.33,
+      "median_lockup_pct": 10.6
+    },
+    "젠레스 존 제로": {
+      "n": 3,
+      "median_market_cap_krw": 1005264000.0,
+      "median_pbr": 1.9,
+      "median_refund_rate_1m_pct": 8.42,
+      "median_lockup_pct": 51.99
+    },
+    "명조": {
+      "n": 2,
+      "median_market_cap_krw": 2522590500.0,
+      "median_pbr": 3.85,
+      "median_refund_rate_1m_pct": 6.37,
+      "median_lockup_pct": 42.5
+    },
+    "트릭컬 리바이브": {
+      "n": 2,
+      "median_market_cap_krw": 1400412750.0,
+      "median_pbr": 2.45,
+      "median_refund_rate_1m_pct": 8.81,
+      "median_lockup_pct": 57.16
+    },
+    "명일방주: 엔드필드": {
+      "n": 2,
+      "median_market_cap_krw": 702575250.0,
+      "median_pbr": 2.15,
+      "median_refund_rate_1m_pct": 12.07,
+      "median_lockup_pct": 33.96
+    },
+    "실버 팰리스": {
+      "n": 2,
+      "median_market_cap_krw": 202424850.0,
+      "median_pbr": 1.75,
+      "median_refund_rate_1m_pct": 0.0,
+      "median_lockup_pct": 33.96
+    },
+    "명일방주": {
+      "n": 2,
+      "median_market_cap_krw": 426087750.0,
+      "median_pbr": 1.8,
+      "median_refund_rate_1m_pct": 16.1,
+      "median_lockup_pct": 50.59
+    },
+    "프로젝트 세카이": {
+      "n": 2,
+      "median_market_cap_krw": 425916400.0,
+      "median_pbr": 1.75,
+      "median_refund_rate_1m_pct": 4.83,
+      "median_lockup_pct": 21.75
+    },
+    "이환": {
+      "n": 2,
+      "median_market_cap_krw": 271886500.0,
+      "median_pbr": 1.6,
+      "median_refund_rate_1m_pct": 13.02,
+      "median_lockup_pct": 45.1
+    }
+  },
+  "badge_occurrence_top15": {
+    "저평가": {
+      "count": 84,
+      "rate_pct": 45.41
+    },
+    "블루칩": {
+      "count": 57,
+      "rate_pct": 30.81
+    },
+    "급상승": {
+      "count": 20,
+      "rate_pct": 10.81
+    },
+    "이벤트": {
+      "count": 13,
+      "rate_pct": 7.03
+    },
+    "자금 여유": {
+      "count": 13,
+      "rate_pct": 7.03
+    },
+    "급등 보호": {
+      "count": 6,
+      "rate_pct": 3.24
+    },
+    "90일 신고가": {
+      "count": 3,
+      "rate_pct": 1.62
+    },
+    "투표 중": {
+      "count": 3,
+      "rate_pct": 1.62
+    },
+    "공모주": {
+      "count": 2,
+      "rate_pct": 1.08
+    },
+    "파는 쪽 우세": {
+      "count": 2,
+      "rate_pct": 1.08
+    },
+    "행운": {
+      "count": 1,
+      "rate_pct": 0.54
+    },
+    "놀이터": {
+      "count": 1,
+      "rate_pct": 0.54
+    },
+    "급등 보호없음": {
+      "count": 1,
+      "rate_pct": 0.54
+    },
+    "고배당": {
+      "count": 1,
+      "rate_pct": 0.54
+    },
+    "신규 상장(2일차)": {
+      "count": 1,
+      "rate_pct": 0.54
+    }
+  },
+  "official_report": {
+    "checked_n": 69,
+    "has_report_y": 2,
+    "ratio_pct": 2.9
+  }
+}
